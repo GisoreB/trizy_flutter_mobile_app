@@ -6,9 +6,21 @@ Trizy is a modern e-commerce platform that brings personalized shopping experien
 
 ### Screenshots
 
-
-
-
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 224119" src="https://github.com/user-attachments/assets/40e1f56a-592a-4d62-aa9b-d591bd0d820e" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 224139" src="https://github.com/user-attachments/assets/178b26c3-9f3d-4c3d-a033-852fe4069db8" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 224148" src="https://github.com/user-attachments/assets/f82ce8a8-dd26-4347-9347-b09e8d7ff64f" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 224252" src="https://github.com/user-attachments/assets/a891b294-63d9-4e51-afaf-44843ae502bf" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 224422" src="https://github.com/user-attachments/assets/0bfa50ec-df60-4173-8ad7-93700ef594c3" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 224522" src="https://github.com/user-attachments/assets/a9f401c1-858c-4db0-b9ce-0c5536f8b708" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 224536" src="https://github.com/user-attachments/assets/d825081f-9247-4b8d-8fed-b7dfdbb175b7" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 224635" src="https://github.com/user-attachments/assets/9ce7665c-b75e-41f6-9aae-3add3a06530d" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 224651" src="https://github.com/user-attachments/assets/44aa926d-d75a-45bd-a751-179855b5d9bd" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 224703" src="https://github.com/user-attachments/assets/0de74916-797b-4fac-9961-59a679726957" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 224739" src="https://github.com/user-attachments/assets/687c445f-5785-4504-a17b-00104fc4f124" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 224855" src="https://github.com/user-attachments/assets/d47cc77e-6bca-4cde-9e79-f56cddff64d0" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 232211" src="https://github.com/user-attachments/assets/07920190-cea4-41ac-972e-2366bef6cf90" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 232842" src="https://github.com/user-attachments/assets/27d00b3f-e0ee-447f-8b84-bd997b455b52" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-13 232921" src="https://github.com/user-attachments/assets/ca88b3e7-e212-48e0-907b-5d7c3d020c97" />
 
 <!-- Features -->
 ### Features
